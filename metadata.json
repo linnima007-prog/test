@@ -1,0 +1,5 @@
+{
+  "name": "Chronicles-of-Chaos",
+  "description": "A simplified turn-based combat simulation with 2 vs 6 characters.",
+  "requestFramePermissions": []
+}
